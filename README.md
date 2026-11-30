@@ -8,7 +8,7 @@
 
 An end-to-end data analysis project transforming raw, messy e-commerce records into an interactive Power BI dashboard. I used Python for data cleaning and feature engineering, MySQL for relational storage and querying, and Power BI for executive reporting.
 
-![Power BI Dashboard Preview](images/PowerBi%20Final%20visuals%20demo.png)
+
 
 ## Project Workflow
 `Raw Excel Data` ➔ `Python (Cleaning & Feature Engineering)` ➔ `MySQL Database` ➔ `SQL Analysis` ➔ `Power BI Dashboard`
@@ -49,7 +49,7 @@ Connected Power BI to the MySQL database and built custom DAX measures (**Total 
 ---
 
 ## Repository Structure
-* `data/` — Raw (`Ecommerce_Unclean_Project.xlsx`) and cleaned (`Clean_Ecommerce.csv`) datasets.
-* `notebooks/` — Jupyter Notebook (`EcommerceFirstProject.ipynb`) containing the complete Python cleaning and SQL export code.
-* `powerbi/` — Power BI Desktop file (`ecommerceDashboard.pbix`) and static PDF export (`ecommerceDashboard.pdf`).
-* `images/` — Screenshots of the final dashboard, Python script execution, and MySQL queries.
+* — Raw (`Ecommerce_Unclean_Project.xlsx`) and cleaned (`Clean_Ecommerce.csv`) datasets.
+* — Jupyter Notebook (`EcommerceFirstProject.ipynb`) containing the complete Python cleaning and SQL export code.
+*  — Power BI Desktop file (`ecommerceDashboard.pbix`) and static PDF export (`ecommerceDashboard.pdf`).
+*  — Screenshots of the final dashboard, Python script execution, and MySQL queries.
